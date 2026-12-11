@@ -29,7 +29,8 @@ I built the application with FastAPI and PostgreSQL and deployed it with Docker 
 
 | Area | Tools and experience |
 | --- | --- |
-| Programming | Python, C/C++ |
+| Programming | Python, C/C++, JavaScript |
+| Frontend development | React |
 | AI and computer vision | PyTorch, TensorFlow, OpenCV, YOLO, transfer learning |
 | Conversational AI | Local language model integration, speech-to-text, text-to-speech, rule-based analysis |
 | Backend and databases | FastAPI, PostgreSQL, SQLAlchemy, Alembic, Jinja2 |
