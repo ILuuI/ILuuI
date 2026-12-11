@@ -54,5 +54,7 @@ I also create short educational programming videos through **Fix That Code**, ex
 
 ## Contact
 
-- **Email:** [lucas.rivadeneira@unisucrevirtual.edu.co](mailto:lucas.rivadeneira@unisucrevirtual.edu.co)
+- **Personal email:** [rivadeneirazarzalucas@gmail.com](mailto:rivadeneirazarzalucas@gmail.com)
+- **Institutional email:** [lucas.rivadeneira@unisucrevirtual.edu.co](mailto:lucas.rivadeneira@unisucrevirtual.edu.co)
+- **Phone:** +57 305 254 5114
 - **ORCID:** [0009-0004-7201-2905](https://orcid.org/0009-0004-7201-2905)
