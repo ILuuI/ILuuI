@@ -10,6 +10,7 @@ My projects span conversational AI, computer vision, institutional software, and
 
 | Project | Focus | Explore |
 | --- | --- | --- |
+| **Salas Unisucre** | Academic room scheduling and reservations for Universidad de Sucre, with room availability in a shared calendar. | [Project overview and demos](https://github.com/ILuuI/unisucre-room-scheduling) |
 | **Emoti-Bot: Conversational AI for Emotional Support** | Research prototype combining a local language model, speech interaction, PostgreSQL persistence, and traceable rules and indicators for professional review. | [Documentation](https://github.com/ILuuI/conversational-agent-for-emotional-support) |
 | **Facial Emotion Recognition** | Research on facial expression classification using residual neural networks and ArcFace-based discriminative learning in PyTorch. | [Repository](https://github.com/ILuuI/facial-emotion-recognition-resnet-arcface) |
 | **Smart Store Vision System** | Integration of product detection, firearm detection, facial expression classification, and RFID identification in a simulated retail environment. | [Repository](https://github.com/ILuuI/smart-store-vision-system) |
@@ -20,9 +21,9 @@ These projects include collaborative research. Individual repositories document 
 
 ## Backend development
 
-I am also developing an institutional **room booking system** with FastAPI and PostgreSQL. It includes role-based access, approval workflows, scheduling conflict management, institutional overrides, email notifications, and audit history. Current work includes Docker-based deployment for a university pilot.
+I developed and documented **Salas Unisucre** for Universidad de Sucre. The application moves room scheduling from manual coordination in Excel to a shared calendar and supports reservation approvals, conflict checks, and semester schedule imports.
 
-This project's source code is maintained in a private repository.
+I built the application with FastAPI and PostgreSQL and deployed it with Docker Compose for a university pilot. The [public showcase](https://github.com/ILuuI/unisucre-room-scheduling) includes architecture diagrams, workflows, and demo views. The application source code is maintained in a private repository.
 
 ## Technical toolkit
 
